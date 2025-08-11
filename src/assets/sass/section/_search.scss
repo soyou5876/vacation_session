@@ -1,0 +1,181 @@
+.search_wrap {
+    width: 414px;
+    height: 896px;
+    padding: 0 20px var(--nav-h);
+    position: relative;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+    .header {
+        display: flex;
+        margin-top: 30px;
+
+        .search_miniwrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+            width: 324px;
+            height: 51px;
+            padding: 20px 25px;
+            background-color: var(--gray01);
+            border-radius: 15px;
+
+            .se_inner {
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                width: 100%;
+            }
+
+            .se_icon {
+                width: 18px;
+                height: 18px;
+                margin-right: 10px;
+            }
+
+            p {
+                font-size: 14px;
+                font-weight: 600;
+            }
+        }
+
+        button {
+            margin-left: 20px;
+        }
+    }
+
+    .menu {
+        flex: 1 1 auto;
+        overflow-y: auto;
+        margin-top: 10px;
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px 14px;
+
+        .product {
+            width: 173px;
+            height: 248px;
+            border-radius: 18px;
+            border: 1px solid var(--gray03);
+            padding: 16px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+
+            .img,
+            .img3,
+            .img4,
+            .img5,
+            .img6 {
+                height: 110px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 8px;
+
+                img {
+                    max-width: 100%;
+                    max-height: 100%;
+                    object-fit: contain;
+                    display: block;
+                }
+            }
+
+            .img3 {
+                width: 72px;
+                height: 96px;
+                margin: 10px auto;
+            }
+
+            .img4 {
+                width: 61px;
+                height: 93px;
+                margin: 10px auto;
+            }
+
+            .img5 {
+                width: 51px;
+                height: 91px;
+                margin: 10px auto;
+            }
+
+            .img6 {
+                width: 100px;
+                height: 65px;
+                margin: 10px auto;
+            }
+
+            .detail {
+                min-height: 56px;
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start;
+
+                h2 {
+                    font-size: 16px;
+                    margin: 8px 0 4px;
+                }
+
+                p {
+                    color: var(--gray02);
+                    margin: 0;
+                }
+            }
+
+            .btn {
+                margin-top: auto;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                h1 {
+                    font-size: 18px;
+                    margin: 0;
+                }
+
+                .plus_btn {
+                    width: 45px;
+                    height: 45px;
+                    background-color: var(--green);
+                    border-radius: 17px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin: 0;
+
+                    img {
+                        width: 17px;
+                        height: 17px;
+                    }
+                }
+            }
+        }
+    }
+
+    .nav_wrap {
+        max-width: 414px;
+        height: var(--nav-h);
+        display: flex;
+        align-items: center;
+        margin: 0 auto;
+        border-radius: 15px;
+        box-shadow: 0px -12px 37px 0px rgba(230, 235, 243, 0.5);
+        z-index: 10;
+        position: absolute;
+        left: 55%;
+        bottom: 0;
+        transform: translateX(-50%);
+        width: calc(100% + 40px);
+        margin-left: -20px;
+        margin-right: -20px;
+        background-color: #fff;
+        margin-top: 0 !important;
+        .bar {
+            margin-top: 80px;
+        }
+    }
+}

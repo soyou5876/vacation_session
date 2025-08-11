@@ -1,0 +1,36 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css');
+
+:root {
+  // 폰트 설정
+  --mainfont: 'Pretendard Variable', Pretendard, system-ui, -apple-system,
+               'Segoe UI', Roboto, 'Noto Sans KR', 'Apple SD Gothic Neo',
+               'Malgun Gothic', sans-serif;
+
+  // 컬러 설정
+  --background: #F6F6F9;
+  --main: #31A063;
+  --white: #FFFFFF;
+  --gray01: #F2F3F2;
+  --gray02: #7C7C7C;
+  --gray03: #E2E2E2;
+  --gray04: #333333;
+  --black: #000000;
+  --green: #53B175;
+  --none: #00000000;
+
+  // 폰트 세팅
+  color: var(--gray04);
+  font-family: var(--mainfont);
+  font-size: 16px;
+  font-weight: 400;
+
+  // 폰트 최적화
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--mainfont);
+}

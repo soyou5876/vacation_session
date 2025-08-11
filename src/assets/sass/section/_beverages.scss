@@ -1,0 +1,79 @@
+.beverages_wrap {
+    padding: 0px 20px;
+    height: 886px;
+    width: 100%;
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 50px auto;
+    }
+
+    .menu {
+        margin-top: -20px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 16px 14px;
+
+        .product {
+            width: 173px;
+            height: 248px;
+            border-radius: 18px;
+            border: 1px solid var(--gray03);
+            padding: 20px 10px 20px 20px;
+
+            .img {
+                width: 44px;
+                height: 89px;
+                align-items: center;
+                justify-content: center;
+                display: flex;
+                margin: 10px auto;
+            }
+
+            .detail {
+                h2 {
+                    font-size: 16px;
+                    margin-top: 15px;
+                }
+
+                p {
+                    color: var(--gray02);
+                }
+            }
+
+            .btn {
+                display: flex;
+
+                h1 {
+                    font-size: 18px;
+                    margin-top: 25px;
+                }
+
+                .plus_btn {
+                    width: 45px;
+                    height: 45px;
+                    background-color: var(--green);
+                    border-radius: 17px;
+                    margin-top: 15px;
+                    margin-left: 45px;
+
+                    img {
+                        width: 17px;
+                        height: 17px;
+                    }
+                }
+            }
+        }
+    }
+    .bar{
+        background-color: #e6e6e6;
+        width: 134px;
+        height: 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px auto;
+    }
+}
